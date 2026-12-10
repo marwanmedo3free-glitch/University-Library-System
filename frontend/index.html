@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Library Management System</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+
+<body>
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-icon">📚</span>
+                <div>
+                    <h2>UniLibrary</h2>
+                    <small>Management System</small>
+                </div>
+            </div>
+
+            <p class="nav-label">MAIN MENU</p>
+
+            <nav>
+                <button class="nav-link active" data-page="dashboard">
+                    <span>▦</span> Dashboard
+                </button>
+                <button class="nav-link" data-page="books">
+                    <span>📖</span> Books
+                </button>
+                <button class="nav-link" data-page="members">
+                    <span>👥</span> Members
+                </button>
+                <button class="nav-link" data-page="publishers">
+                    <span>🏢</span> Publishers
+                </button>
+                <button class="nav-link" data-page="loans">
+                    <span>📋</span> Loans
+                </button>
+                <button class="nav-link" data-page="reservations">
+                    <span>🔖</span> Reservations
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                Backend connection
+                <small id="connection-status">Checking...</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1 id="page-title">Dashboard</h1>
+                    <p>University Library Management System</p>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="admin-label">Library Management</span>
+                </div>
+            </header>
+
+            <section id="content">
+                <div class="loading">Loading application...</div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+</body>
+</html>
