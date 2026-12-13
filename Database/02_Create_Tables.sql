@@ -33,7 +33,7 @@ CREATE TABLE Books (
         FOREIGN KEY (Publisher_ID)
         REFERENCES Publishers(Publisher_ID),
 
-    CONSTRAINT CHK_Publication_Year
+    CONSTRAINT CHK_Publication_Yearvar 
         CHECK (Publication_Year BETWEEN 1000 AND 2100)
 );
 
